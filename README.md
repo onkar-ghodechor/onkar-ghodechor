@@ -169,3 +169,4 @@ A web-based learning project exploring the presentation of electronics-related e
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0891B2&height=120&section=footer" width="100%" alt="Decorative footer"/>
 
 </div>
+<!-- Testing my GitHub YOLO achievement -->
