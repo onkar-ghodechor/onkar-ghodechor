@@ -1,116 +1,171 @@
+
 <div align="center">
 
-<img src="decode-circuit.svg" alt="Decode Circuit Engineering Banner" width="100%">
+<img src="decode-circuit.svg" width="100%" alt="Decode Circuit Engineering Banner"/>
+
+<br/>
 
 # ONKAR GHODECHOR
 
-### ENTC Engineering Student | Aspiring Embedded Systems Developer
+### `Electronics & Telecommunication Engineer in Progress`
 
-**Exploring the connection between electronics, code, and practical technology.**
+<a href="https://github.com/onkar-ghodechor">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+</a>
+<a href="https://www.linkedin.com/in/onkar-ghodechor-845059370/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+</a>
 
-[![GitHub](https://img.shields.io/badge/GitHub-onkar--ghodechor-181717?style=for-the-badge&logo=github)](https://github.com/onkar-ghodechor)
-[![C](https://img.shields.io/badge/C-Learning-00599C?style=for-the-badge&logo=c)](https://en.cppreference.com/w/c/)
-[![C++](https://img.shields.io/badge/C++-Learning-00599C?style=for-the-badge&logo=cplusplus)](https://isocpp.org/)
-[![ENTC](https://img.shields.io/badge/Field-Electronics%20%26%20Telecommunication-0A66C2?style=for-the-badge)](https://github.com/onkar-ghodechor)
+<br/>
 
-</div>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=ENTC+Engineering+Student;Aspiring+Embedded+Systems+Developer;Exploring+IoT+%26+Smart+Technology;Learning+%7C+Building+%7C+Innovating" alt="Typing SVG"/>
 
----
+<br/>
 
-## About Me
-
-I'm an Electronics and Telecommunication Engineering student building a foundation in programming and practical engineering. I'm interested in how software can interact with electronic systems to solve everyday problems.
-
-I enjoy learning by experimenting, documenting what I build, and improving one project at a time.
-
-- Currently learning **C and C++**
-- Exploring **Embedded Systems, ESP32, and IoT**
-- Building programming and problem-solving fundamentals
-- Practising **Git and GitHub** for version control and project documentation
-- Interested in **Digital Electronics, Automation, and Hardware-Software Integration**
-
----
-
-## Technical Toolkit
-
-| Area | Tools and Technologies |
-|:--|:--|
-| Programming | C, C++ |
-| Version Control | Git, GitHub |
-| Development Environment | Visual Studio Code |
-| Embedded and IoT | ESP32, Microcontrollers, Sensors |
-| Engineering Interests | Digital Electronics, Communication Systems, Automation |
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=c,cpp,git,github,vscode&theme=dark" alt="Technical skills">
+*Turning curiosity into code and ideas into engineering projects.*
 
 </div>
 
 ---
 
-## Featured Projects
+## ◈ ABOUT ME
 
-### 01. Smart Firefighter Assist – ESP32
+Hey! I'm **Onkar Ghodechor**, an Electronics and Telecommunication Engineering student passionate about the intersection of electronics, programming, and emerging technologies.
 
-An engineering project exploring how an ESP32-based system can support firefighter safety through connected electronics.
+I believe engineering is about understanding problems, experimenting with solutions, and continuously improving the way things work.
 
-**Focus:** ESP32 · Embedded Systems · Hardware and Software
-
-[![View Project](https://img.shields.io/badge/View_Project-GitHub-181717?style=for-the-badge&logo=github)](https://github.com/onkar-ghodechor/smart-firefighter-assist-esp32)
-
-### 02. ElectroLearn
-
-A learning-focused website project created to explore web development and present electronics-related learning content.
-
-**Focus:** Web Development · Learning Resources
-
-[![Live Website](https://img.shields.io/badge/Live_Website-Visit-0A66C2?style=for-the-badge&logo=vercel)](https://electrolearn-rouge.vercel.app/)
+- 🎓 Electronics & Telecommunication Engineering Student
+- 💻 Currently learning C and C++
+- ⚡ Exploring Embedded Systems and ESP32
+- 🌐 Interested in IoT and Smart Automation
+- 🔧 Exploring Hardware-Software Integration
+- 🚀 Building projects and documenting my learning journey
 
 ---
 
-## Currently Exploring
+## ◈ TECH STACK & TOOLKIT
 
-- **Embedded Systems:** Understanding microcontrollers and firmware.
-- **ESP32 and IoT:** Exploring connected devices and sensor-based applications.
-- **C/C++:** Strengthening programming fundamentals.
-- **Digital Electronics:** Understanding the logic behind electronic systems.
-- **Git and GitHub:** Improving project organisation and collaboration.
+### Programming Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=c,cpp" alt="C and C++"/>
+</p>
+
+### Developer Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" alt="Git, GitHub, VS Code and Linux"/>
+</p>
+
+### Engineering Interests
+
+<p>
+<img src="https://img.shields.io/badge/Embedded_Systems-111827?style=for-the-badge&logo=arduino&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/ESP32-111827?style=for-the-badge&logo=espressif&logoColor=E7352C"/>
+<img src="https://img.shields.io/badge/Internet_of_Things-111827?style=for-the-badge&logo=internetofthings&logoColor=00D9FF"/>
+<img src="https://img.shields.io/badge/Digital_Electronics-111827?style=for-the-badge"/>
+</p>
 
 ---
 
-## GitHub Statistics
+## ◈ FEATURED PROJECTS
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🔥 Smart Firefighter Assist
+
+An ESP32-based engineering project exploring connected electronics for firefighter safety.
+
+**Focus:**
+- ESP32
+- Embedded Systems
+- Hardware-Software Integration
+
+<a href="https://github.com/onkar-ghodechor/smart-firefighter-assist-esp32">VIEW PROJECT ↗</a>
+
+</td>
+<td width="50%" valign="top">
+
+### ⚡ ElectroLearn
+
+A web-based learning project exploring the presentation of electronics-related educational content.
+
+**Focus:**
+- Web Development
+- Learning Resources
+- Digital Presentation
+
+<a href="https://electrolearn-rouge.vercel.app/">VISIT WEBSITE ↗</a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## ◈ CURRENTLY EXPLORING
+
+```text
+01 / C & C++ Programming
+02 / Embedded Systems
+03 / ESP32 & Microcontrollers
+04 / Internet of Things
+05 / Digital Electronics
+06 / Hardware-Software Integration
+```
+
+---
+
+## ◈ GITHUB ANALYTICS
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=onkar-ghodechor&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=onkar-ghodechor&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=onkar-ghodechor&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages">
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=onkar-ghodechor&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 
-<img width="95%" src="https://streak-stats.demolab.com?user=onkar-ghodechor&theme=github-dark-blue&hide_border=true" alt="GitHub Contribution Streak">
+<br/><br/>
+
+<img width="95%" src="https://streak-stats.demolab.com?user=onkar-ghodechor&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 
 </div>
 
 ---
 
-## Engineering Goals
+## ◈ MY ENGINEERING ROADMAP
 
-- Strengthen C and C++ programming skills.
-- Improve logical thinking and problem-solving.
-- Build practical projects using microcontrollers and sensors.
-- Explore embedded development and IoT applications.
-- Develop a meaningful engineering portfolio.
+- [x] Start learning programming fundamentals
+- [x] Explore Git and GitHub
+- [ ] Improve C and C++ problem-solving
+- [ ] Develop practical ESP32 projects
+- [ ] Explore IoT-based applications
+- [ ] Build advanced embedded systems
+- [ ] Contribute to open-source projects
 
 ---
 
-## Connect With Me
+## ◈ LET'S CONNECT
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github)](https://github.com/onkar-ghodechor)
+<a href="https://github.com/onkar-ghodechor">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-**Open to learning, sharing ideas, and collaborating on interesting engineering projects.**
+<a href="https://www.linkedin.com/in/onkar-ghodechor-845059370/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-*Learn by building. Improve by experimenting.*
+<br/><br/>
+
+### OPEN TO LEARNING • COLLABORATION • INNOVATION
+
+*Engineering ideas. Building possibilities.*
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:164E63,100:0891B2&height=120&section=footer" width="100%" alt="Decorative footer"/>
 
 </div>
